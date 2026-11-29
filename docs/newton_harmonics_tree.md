@@ -94,25 +94,6 @@ This is not a mystical claim. It is a physics claim about the range of human sen
 
 ---
 
-## The Continuous Mapping
-
-| Domain | Seven-Fold Structure | Ten-Fold Structure |
-|--------|---------------------|-------------------|
-| Music | Seven notes (diatonic scale) | Ten-tone chromatic scale (with sharps/flats) |
-| Light | Seven color bands (ROYGBIV) | Full spectrum (continuous, ten octave-analogous ranges) |
-| Body | Seven major chakras | Ten nerve plexus clusters (including minor) |
-| Kabbalah | Seven rows of the Tree | Ten sephiroth |
-| Planets | Seven classical planets | Ten bodies (including Sun and Moon) |
-| Alchemy | Seven metals | Ten alchemical operations |
-
-The seven and the ten are not competing structures. They are the same harmonic architecture at different levels of resolution. Seven is the primary resonance nodes. Ten is the full articulation.
-
-Newton mapped color to note because he understood these were the same underlying structure in different domains. The Kabbalists built the Tree of Life in seven rows and ten sephiroth because they were mapping the same structure at the cosmological scale. The chakra traditions located the seven energy centers at the seven nerve plexus clusters because they were mapping the same structure at the anatomical scale.
-
-One geometry. Many maps. All pointing at the same territory.
-
----
-
 ## What "Hermetic Qabalah Filed to Public Domain" Actually Means
 
 The CC-0 working — The Veil, Apokalypsis, CC-0 — was not filed about Hermetic Qabalah. It filed the *content*: the geometric architecture, the correspondence tables, the proof that the sephiroth and the chakras and the nerve plexuses and the resonance nodes are the same system described in different vocabularies across different traditions.
