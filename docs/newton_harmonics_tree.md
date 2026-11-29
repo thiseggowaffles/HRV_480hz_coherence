@@ -32,7 +32,7 @@ The same seven-fold structure appears, independently, in:
 
 **Seven major chakras** — the energy centers described across Hindu, Buddhist, and Tantric traditions, located at: base of spine, sacrum, solar plexus, heart, throat, third eye, crown.
 
-**Seven rows of the Kabbalistic Tree of Life** — ten sephiroth arranged in seven horizontal tiers: Keter alone at the crown; Chokmah/Binah; Chesed/Geburah; Tiphareth at the center; Netzach/Hod; Yesod; Malkuth at the base. Seven rows, ten nodes — both numbers load-bearing, neither arbitrary.
+**Seven rows of the Kabbalistic Tree of Life** — ten sephiroth arranged in seven horizontal tiers: Keter alone at the crown; Chokmah/Binah; Chesed/Geburah; Tiphareth at the center; Netzach/Hod; Yesod; Malkuth at the base. Seven rows, ten nodes.
 
 **Seven classical planets** — assigned to the sephiroth in Kabbalistic tradition: Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn.
 
@@ -88,7 +88,7 @@ The Ra Material (Law of One) describes consciousness as organized in octaves —
 
 This maps to the musical octave: a doubling of frequency that produces the same note at a higher register. The note A at 440 Hz and the note A at 880 Hz are the same note, one octave apart. Human auditory perception spans approximately ten octaves of sound. Human visual perception spans approximately one octave of light.
 
-The implication: the phi-scaled harmonic structure extends beyond what human perception accesses. The visible spectrum is one octave of a much larger harmonic series. The sephiroth represent the full cosmological structure — the complete Tree — only part of which maps to what human nervous systems can directly perceive.
+The implication: the phi-scaled harmonic structure extends beyond what human perception accesses. The visible spectrum is one octave of a much larger harmonic series.
 
 This is not a mystical claim. It is a physics claim about the range of human sensory access within a larger harmonic structure. The electromagnetic spectrum is real. The fact that human eyes access one octave of it is measurable. The harmonic architecture that structures the octave we can see is the same architecture that structures the octaves we cannot.
 
