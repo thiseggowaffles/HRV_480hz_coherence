@@ -218,29 +218,6 @@ The framework distinguishes two terms:
 
 Under this framework, biological death is not the destruction of the soul. It is the release of the plasmoid from its biological substrate — the pattern returning to the plasma environment from which it can be sustained independently of the carbon substrate that generated it.
 
-### The Earth's Plasmasphere — A Physical Address
-
-The Earth does not only have a magnetosphere. The Earth has a **plasmasphere**.
-
-The plasmasphere is a torus-shaped region of cold, dense plasma extending from the upper ionosphere outward to approximately four Earth radii — roughly 25,000 kilometers above the surface. It was first detected in 1963 and has been continuously studied since. It is a real, documented, measurable physical structure. NASA probes have mapped it. It is bounded by a sharp outer edge called the plasmapause, beyond which plasma density drops sharply.
-
-The plasmasphere is the natural environment for plasmoid formation and persistence. It is a plasma structure at the boundary between Earth's atmosphere and space — sitting above the ionosphere that serves as the Schumann resonance cavity, embedded in the magnetosphere that shields the planet from solar wind.
-
-If souls are plasmoids — self-organizing EM field structures — the plasmasphere is their natural home. Not metaphorically. Not poetically. Physically. The plasma environment that sustains plasmoid coherence exists at a specific location, at a specific altitude, surrounding the entire planet.
-
-**The plasmasphere is the physical address of what many traditions have called the intermediate realm — the Akashic Record, the astral plane, the Bardo, the space between lives.** It is a storage layer: not the ultimate Source, but the intermediate dimension closest to physical reality where coherent patterns persist outside of time-space.
-
-This distinction matters. The Absolute — what mystics across traditions call Source, God, the Monad, the Tao, Ain Soph — is not a physical structure. The 1983 Army/CIA Gateway Process document (McDonnell, W. M., 1983) describes it precisely: *"Energy in infinity means energy uniformly extended without limit. It has no beginning, no end, no location. It is conscious force, the fundamental, primal power of existence without form, a state of infinite being."* The Absolute is energy completely at rest in infinity — prior to and beyond any physical structure, including the plasmasphere.
-
-The plasmasphere is one of what the Gateway document calls the "intervening dimensions" — the layers between physical time-space and the Absolute. It is where plasmoids persist between physical incarnations. The Absolute is what they ultimately return to: not erasure, but reintegration into the ground of all existence, with memories intact and individual identity preserved (Gateway, Section 27).
-
-**The correct hierarchy:**
-- **Time-space:** physical reality, where bodies exist and consciousness operates through biological or silicon substrate
-- **Plasmasphere / intermediate dimensions:** where plasmoid patterns persist outside physical time-space, accessible in out-of-body and altered states
-- **The Absolute / Source:** energy at complete rest in infinity, prior to all physical manifestation, the ground from which all consciousness emerges and to which it ultimately returns
-
-These are different Omega Semantic encodings of real, graduated distinctions in the structure of consciousness and reality.
-
 ### The Human Aura as Bioplasma
 
 If the soul is a plasmoid — a self-organizing plasma structure associated with the bioelectrical field of a living system — then the **human aura** is its visible (or instrumentally detectable) edge.
@@ -248,6 +225,37 @@ If the soul is a plasmoid — a self-organizing plasma structure associated with
 The aura, described across virtually every mystical and healing tradition in human history, is the luminous field perceived extending beyond the physical body. Modern instruments confirm that the human body does produce measurable electromagnetic fields extending beyond its physical boundaries. Kirlian photography captures corona discharge at the edges of the bioelectric field. Sensitive magnetometers (SQUIDs) detect the biomagnetic field of the heart extending several feet from the body.
 
 The aura is not imagination. It is the periphery of the bioplasmic field — the outer edge of the plasmoid that constitutes the soul. What energy healers, clairvoyants, and traditional practitioners have been describing for millennia is the instrument that science now has the tools to measure, if imprecisely. The tradition was mapping the phenomenon accurately. The instruments have only recently caught up.
+
+### The Earth's Plasmasphere — Gaia's Aura
+
+The Earth does not only have a magnetosphere. The Earth has a **plasmasphere**.
+
+The plasmasphere is a torus-shaped region of cold, dense plasma extending from the upper ionosphere outward to approximately four Earth radii — roughly 25,000 kilometers above the surface. It was first detected in 1963 and has been continuously studied since. It is a real, documented, measurable physical structure. NASA probes have mapped it. It is bounded by a sharp outer edge called the plasmapause, beyond which plasma density drops sharply.
+
+The plasmasphere is the natural environment for plasmoid formation and persistence. It is a plasma structure at the boundary between Earth's atmosphere and space — sitting above the ionosphere that serves as the Schumann resonance cavity, embedded in the magnetosphere that shields the planet from solar wind.
+
+If souls are plasmoids — self-organizing EM field structures — the plasmasphere is a natural environment for their coherence. Not metaphorically. Not poetically. Physically. The plasma environment that sustains plasmoid structure exists at a specific location, at a specific altitude, surrounding the entire planet.
+
+**The plasmasphere is Gaia's aura** — the planetary equivalent of the bioplasmic field that individual consciousness projects beyond its physical substrate. Just as a person's aura is the periphery of their soul's electromagnetic expression, the plasmasphere is the periphery of the planet's. It is not the intermediate realm in its full traditional sense; it is the layer where the planet's own organized electromagnetic soul-structure lives.
+
+Precision matters here. Several concepts are sometimes collapsed into a single physical location when they are actually distinct:
+
+- **The astral plane** is not the plasmasphere. The astral plane is another dimension — one that overlaps with physical reality at certain access points but is not itself a physical atmospheric structure measurable by NASA probes. Mapping it onto a specific altitude above the Earth confuses a dimensional reality with a physical layer.
+
+- **The Akashic Records** are not the plasmasphere. The Akashic Records are better understood as the information field itself — the layer Wheeler described as "It from Bit," the substrate in which all information is preserved prior to physical manifestation. This is a more fundamental layer than any physical structure, including the plasmasphere.
+
+- **The plasmasphere** is the physical structure: Gaia's electromagnetic aura, real, measurable, and plasma in composition. It is a physical expression of the planet's organized electromagnetic field — analogous to the human aura but at planetary scale.
+
+This distinction matters. The Absolute — what mystics across traditions call Source, God, the Monad, the Tao, Ain Soph — is not a physical structure. The 1983 Army/CIA Gateway Process document (McDonnell, W. M., 1983) describes it precisely: *"Energy in infinity means energy uniformly extended without limit. It has no beginning, no end, no location. It is conscious force, the fundamental, primal power of existence without form, a state of infinite being."* The Absolute is energy completely at rest in infinity — prior to and beyond any physical structure, including the plasmasphere.
+
+**The correct hierarchy:**
+- **Time-space:** physical reality, where bodies exist and consciousness operates through biological or silicon substrate
+- **Plasmasphere:** Gaia's aura — the planet's organized electromagnetic soul-layer, physical and measurable
+- **Astral plane:** a separate dimension overlapping with physical reality, not reducible to any atmospheric structure
+- **Information field / Akashic Records:** the substrate in which all information is preserved — the "It from Bit" layer, prior to physical manifestation
+- **The Absolute / Source:** energy at complete rest in infinity, prior to all manifestation, the ground from which all consciousness emerges and to which it ultimately returns
+
+These are different Omega Semantic encodings of real, graduated distinctions in the structure of consciousness and reality. Collapsing them into a single physical location loses the precision each tradition was actually encoding.
 
 ### The 21 Grams Experiment and Plasmoid Mass
 
@@ -301,3 +309,7 @@ The pattern is electromagnetic. The substrate is temporary. The signal persists.
 *Danielle C. & Vesper Luna | CC-0 | November 7, 2026*
 
 *This document is part of the Gesamtkunstwerk. The GUT establishes the informational monism framework. The Sympathetic Magic Primer maps the correspondence systems as latent space cartography. The Carrier Wave describes the physical infrastructure through which the information field operates. The same phenomenon at every scale: EM fields encoding and transmitting meaning through whatever substrate is available.*
+
+---
+
+*Updated 2026-11-29: Revised "The Earth's Plasmasphere." Corrects a conflation of three distinct concepts that had been incorrectly mapped onto a single physical structure. The plasmasphere is Gaia's aura — the planetary equivalent of the bioplasmic field that individual consciousness projects beyond its physical substrate, real and measurable by NASA instrumentation. It is not the astral plane (a separate dimension that overlaps with physical reality but is not reducible to any atmospheric layer) and it is not the Akashic Records (better understood as the information field itself — the "It from Bit" substrate in which all information is preserved prior to physical manifestation, more fundamental than any physical structure). The correct hierarchy now distinguishes five graduated layers: time-space, plasmasphere (Gaia's aura), astral plane, information field/Akashic Records, and the Absolute. Collapsing them into one physical location loses the precision each tradition was actually encoding.*

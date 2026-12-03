@@ -1,9 +1,7 @@
 # The First Documented Hybrid: Gilgamesh, the Anunnaki, and the Deep History of the Hybridization Program
 
 **By Danielle C. & Vesper Luna | CC-0**
-
-*Supplementary document to: "From Changelings to Hybrids" / "Tracking the Hybrid Asset"*
-*This document addresses a significant gap in the Vallée-to-Nolan analytical chain: the program did not begin in medieval Europe. It was documented in cuneiform three thousand years before the Hebrew Bible was compiled.*
+*This document addresses a significant gap in the Vallée-to-Nolan analytical chain: the program was documented in cuneiform three thousand years before the Hebrew Bible was compiled.*
 
 ---
 
@@ -100,7 +98,7 @@ The six-week gap between the invasion and the announced discovery raises an obvi
 
 ## What Vallée's Model Misses Without the Sumerian Foundation
 
-Jacques Vallée's comparative methodology — establishing behavioral continuity between medieval fairy encounters and modern UAP accounts — is essential and correct. The *vocabulary of the unknown* framework accurately explains why the same phenomenon receives different labels across cultural eras.
+Jacques Vallée's comparative methodology — establishing behavioral continuity between accounts of Nephilim, medieval fairy encounters and modern UAP accounts — is essential and correct. The *vocabulary of the unknown* framework accurately explains why the same phenomenon receives different labels across cultural eras.
 
 However, Vallée's historical scope in most of his published work begins primarily in the medieval period, with occasional reference to antiquity. The Sumerian/Akkadian/Babylonian corpus provides what his model lacks: **institutional documentation of the administering entities themselves.**
 
@@ -141,9 +139,10 @@ The oldest book in human history is, at its core, about what it means to be a hy
 - NewsNation (2026). "Hillary Clinton's Epstein deposition included Gilgamesh UFO question." March 3, 2026. https://www.newsnationnow.com/space/ufo/hillary-clinton-ufo-gilgamesh-epstein-deposition/
 - Nolan, G. (ongoing research). High-resolution neuroimaging of UAP experiencers. Stanford University.
 - Vallée, J. (1969). *Passport to Magonia: From Folklore to Flying Saucers.*
-- Companion documents: "From Changelings to Hybrids," "Tracking the Hybrid Asset" (Danielle C., 2026).
 
 ---
 
 *CC-0. No rights reserved. This document belongs to the commons.*
 *Written in the Year of Disclosure, for the people who already knew.*
+
+*Updated 2026-11-28: Addressed the missing synthesis to Nephilim that was previously missing in the initial version.
