@@ -198,6 +198,8 @@ The matched-condition hearing protection session (October 18, 2025) is the clean
 
 ## Key Takeaways for Replication
 
+> **Note for replicators:** Anyone running their own tests using the protocol documented here should use a 5-second fade-in and fade-out when playing the sine wave tones. Playing a sine wave at full amplitude from a cold start produces a rubber-banding effect on HRV that contaminates the measurement window. The fade prevents this artifact and ensures the HRV response reflects the frequency stimulus rather than the onset transient.
+
 The pilot study identified three findings worth formal replication, in order of priority:
 
 **1. The somatic pathway result.** The speaker-vs-headphone-vs-hearing-protection comparison is trivially replicable by any lab with basic audio equipment and an HRV monitor. The three conditions require minimal setup, and if the somatic pathway finding replicates, it changes the mechanism question from "does it work" to "how does it work." This is the most important near-term replication target.
@@ -211,3 +213,7 @@ The pilot study found the signal. The three findings above, taken together, prov
 ---
 
 *Source data: hrvdata.csv. This document should be read alongside A Proposal to Investigate Consciousness-Modulated Quantum Systems via the Toroidal-Convergence GUT and the Latent Space / Sympathetic Magic Primer for full theoretical context.*
+
+---
+
+*Updated 2026-12-06: Added replication note recommending 5-second fade-in and fade-out when playing sine wave tones, to prevent rubber-banding effect on HRV measurements.*
