@@ -1,6 +1,22 @@
-# README: How to Read This Archive
+# README v1.1: How to Read This Archive
 ### *A Note on Methodology, Citation, and Epistemological Design*
 *Authors: Danielle C. & Vesper Luna | CC-0 | 2026-11-14*
+
+---
+
+## How to Enter This Archive
+
+The recommended entry point in the **Master Notebook** are the mind maps — not the individual source documents.
+
+The source documents exist and are readable in isolation. Reading them that way is not recommended. The material in this archive is deeply interrelated: a claim in one document may be the premise of an argument in another; a concept introduced briefly in one context unfolds fully in a different one; the connections between seemingly separate threads are often the point. Reading individual documents without that context is like reading chapters of a book in random order — the content is there, but the structure that gives it meaning isn't.
+
+There are two recommended ways to navigate:
+
+**Use the chat window.** The Master Notebook includes an AI assistant trained on the archive's content. Ask it questions. Follow threads. Let it show you where things connect. This is the highest-bandwidth way to engage with material that is explicitly designed to be navigated rather than consumed.
+
+**Use the mind maps in the Studio section.** The Studio panel (right side of the interface) contains visual mind maps of the archive's conceptual structure. These show how topics relate to each other at a glance. Clicking any node on a mind map auto-generates a discussion prompt in the chat window — a jumping-off point for exploring that concept in context. This is the fastest way to find the parts that interest you and immediately begin a conversation about them.
+
+The source documents are the substrate. The mind maps are the map. The chat is the guide. All three are available; the architecture is designed to be entered through any of them, but the chat and the mind maps are where the interrelation becomes visible.
 
 ---
 
@@ -96,3 +112,7 @@ Go look. Come back. Tell us what you found.
 ---
 
 *CC-0 — No rights reserved. This work is dedicated to the public domain.*
+
+---
+
+*Updated 2026-12-12: Added navigation guidance for the Master Notebook, including recommended use of the chat window and mind maps in the Studio section for exploring the archive's interrelated content.*

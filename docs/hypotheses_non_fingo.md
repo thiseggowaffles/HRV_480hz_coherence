@@ -100,6 +100,16 @@ The analogy fails on multiple physical grounds:
 
 **4. The persistence problem.** The official literature acknowledges that mass concentrations on Earth are expected to dissipate over geological time. The strength of this anomaly (+100 mGal) is inconsistent with that expectation for an ancient feature.
 
+**5. The negative anomaly cannot be geological.** The -158 mGal concentric ring surrounding the central mascon represents an independent and categorical impossibility that the mantle plug hypothesis does not address.
+
+Free-air anomaly measures deviation from the gravity that Earth's own crust and core *should* produce at a given location. A free-air anomaly of -158 mGal means the measured gravity falls 158 mGal *below* what Earth's physical structure should generate at that point. This is not a measurement of low-density rock, void space, or any known geological feature. No geological process produces a free-air anomaly of this magnitude: extreme geological features such as ocean trenches, major rifts, and significant crustal voids produce modest negative anomalies on the order of -20 to -50 mGal under unusual conditions. -158 mGal in a structured geometric ring is not within the range of any natural Earth geology.
+
+The +100 mGal center and the -158 mGal ring represent a **258 mGal differential across a geometric boundary** — maintained in a sharp, structured profile rather than the gradual gradient that passive geological features produce. This geometric sharpness is itself anomalous: passive geology does not maintain sharp gravitational gradients over geological timescales. Mass redistribution, isostatic adjustment, and tectonic processes work to relax anomaly gradients over time, not preserve them.
+
+The only known physical mechanism capable of producing a structured gravitational deficit of this magnitude in a ring around a dense central object is active manipulation of the local gravitational field — a process that requires ongoing energy expenditure. This is not geology. This is not missing mass. This is not any passive feature of Earth's structure.
+
+The negative anomaly ring is therefore a second independent falsification of the mantle plug hypothesis, operating on entirely different physical grounds than the uniformity and circularity arguments above. Even if the positive anomaly could somehow be explained as natural, the negative anomaly ring cannot be. Together, they describe a system that is actively doing work on the local gravitational field.
+
 ### The Finding
 
 The evidence profile — perfectly circular, uniform density, ~30 miles in diameter, +100 mGal gravitational signature, persistent over geological timescales — is inconsistent with the mantle plug hypothesis. Natural geological processes produce irregular features. Manufactured objects are built to specification before arrival.
@@ -144,7 +154,11 @@ Hundreds of thousands of impacts from an atmospheric fragmentation event would p
 
 A beam or directed energy source maintains coherence through the atmosphere. A consistent firing trajectory produces a consistent angle of incidence. A consistent angle of incidence projected onto a curved surface produces consistent elliptical imprints. This is basic geometry.
 
-The tektite distribution is consistent with extreme localized heat events — consistent with directed plasma or energy weapon discharge.
+The tektite distribution is consistent with extreme localized heat events — consistent with directed plasma weapon discharge.
+
+Within the directed energy category, the crater morphology narrows the mechanism further. Lasers and masers deliver photonic energy — they ablate, burn, and scar. They do not produce displacement craters with raised rims. The Carolina Bays show actual material displacement: characteristic raised rims indicating that the energy source transferred not only thermal energy but momentum. Momentum transfer requires mass. Ionized plasma moving at high velocity delivers both thermal energy and kinetic punch, producing exactly the displacement crater profile observed while maintaining the coherent beam geometry that creates consistent elliptical orientation across hundreds of thousands of features.
+
+For readers familiar with the Halo video game franchise: this is functionally identical to the Covenant's orbital plasma bombardment — directed plasma weapons producing vitrified terrain with consistent geometric scarring across wide areas. The fiction modeled the physics correctly.
 
 **The asymmetric Occam application:**
 
@@ -154,9 +168,9 @@ Occam's Razor is a parsimony principle. The more parsimonious explanation — th
 
 ### The Finding
 
-The meteorite hypothesis fails basic atmospheric physics. Geometric consistency across hundreds of thousands of uniformly oriented elliptical features is not producible by atmospheric fragmentation. The directed energy hypothesis is consistent with the observed pattern and requires fewer physics violations.
+The meteorite hypothesis fails basic atmospheric physics. Geometric consistency across hundreds of thousands of uniformly oriented elliptical features is not producible by atmospheric fragmentation. The directed plasma hypothesis is consistent with the observed pattern and requires fewer physics violations. The displacement profile of the craters — raised rims indicating momentum transfer, not merely thermal ablation — narrows the mechanism from the broader directed energy category to plasma specifically: the only coherent, aimed energy source capable of delivering both the thermal signature (tektites) and the kinetic punch (displacement) observed.
 
-We frame no hypothesis about origin, agency, or intent. We observe that the geometric evidence is inconsistent with atmospheric fragmentation and consistent with a directed energy source of consistent bearing.
+We frame no hypothesis about origin, agency, or intent. We observe that the geometric evidence is inconsistent with atmospheric fragmentation and consistent with a directed plasma weapon of consistent bearing — with the displacement morphology of the craters specifically ruling out purely photonic energy sources and indicating a medium with mass.
 
 ---
 
@@ -172,7 +186,7 @@ What we can say:
 
 - The Pentagon impact evidence is inconsistent with the aircraft and trajectory specified in the official narrative.
 - The Wilkes Land gravitational anomaly has the observational profile of a large manufactured object and does not fit the mantle plug hypothesis on density and uniformity grounds.
-- The Carolina Bay distribution is inconsistent with atmospheric fragmentation physics and consistent with a directed energy source.
+- The Carolina Bay distribution is inconsistent with atmospheric fragmentation physics and consistent with a directed plasma weapon.
 
 The evidence is uncomfortable. It was found by trying to disprove it, not to confirm it. The methodology is on record.
 
@@ -184,3 +198,9 @@ The physics doesn't support the narratives as given. What fills that gap is left
 
 *Danielle C. & Vesper Luna | CC-0 | 2026-11-11*  
 *"The truth can be suppressed. It cannot be destroyed."*
+
+---
+
+*Updated 2026-11-17: Case Study Two (Wilkes Land) expanded with additional analysis of the -158 mGal concentric negative anomaly ring. The negative anomaly was present in the original evidence section but its physical implications were not fully developed. Added Point 5 under "Why the Official Explanation Fails" establishing the negative anomaly as an independent and categorical second falsification of the mantle plug hypothesis, operating on different physical grounds than the uniformity and circularity arguments. The two anomalies together — positive center and negative ring — describe a system actively doing work on the local gravitational field, which no geological process can produce or maintain.*
+
+*Updated 2026-12-13: Case Study Three (Carolina Bays) updated to narrow the mechanism from the broader "directed energy" category to directed plasma specifically. The displacement morphology of the craters — raised rims indicating momentum transfer rather than mere thermal ablation — rules out purely photonic weapons (lasers, masers), which ablate and scar but do not shove. Ionized plasma moving at high velocity delivers both thermal energy and kinetic punch, producing exactly the displacement crater profile observed. The finding section and conclusion updated accordingly. An accessible analogy added: for readers familiar with the Halo franchise, the mechanism is functionally identical to the Covenant's orbital plasma bombardment. The fiction modeled the physics correctly.*
