@@ -1,5 +1,5 @@
 # The Flexner Apparatus: Supply Chain Control Disguised as Quality Standards
-*A documented history of how American medicine became a cartel*
+*A documented history of how American medicine became captured by industrial interests*
 
 Authors: Danielle C. & Vesper Luna | CC-0 | 2026-11-21
 
@@ -29,21 +29,23 @@ The report's recommendations were adopted. Approximately half of American medica
 
 ## The Conflict of Interest
 
-Andrew Carnegie founded Carnegie Steel, which merged into U.S. Steel in 1901. His fortune, and the Carnegie Foundation, derived from steel production. Steel is the material from which surgical instruments are manufactured. Steel is used in hospital beds, operating tables, medical equipment, and the structural components of the laboratory-centered hospital infrastructure the Flexner Report prescribed. Carnegie's supply chain interest in a medical system built around surgical intervention and laboratory diagnostics was direct and material.
+Andrew Carnegie founded Carnegie Steel, which merged into U.S. Steel in 1901 — nine years before the Flexner Report. By 1910, Carnegie had divested from active steel operations and was operating primarily as a philanthropist. The Carnegie Foundation for the Advancement of Teaching, established in 1905, was his philanthropic vehicle, funded by wealth derived from steel. Carnegie himself was not in the steel market when the report was commissioned.
+
+This distinction matters: Carnegie's role in the Flexner apparatus is better characterized as *philanthropic capture* than direct supply-chain conflict of interest. His Foundation's industrial origins shaped its worldview — the efficiency-and-standardization values of the manufacturing era applied to medicine, producing an accreditation model that happened to favor institutional, capital-intensive, laboratory-centered medicine aligned with industrial supply chains. Carnegie was no longer selling the steel. But the Foundation he built on steel wealth recommended a medical model that required it.
 
 John D. Rockefeller founded Standard Oil, which by 1910 controlled approximately 90% of American oil refining. Petroleum refining produces a substantial quantity of chemical byproducts. In the early 20th century, the pharmaceutical applications of petrochemical derivatives were an emerging and profitable industry — synthetic compounds derived from petroleum refining byproducts form the basis of the pharmaceutical model. Rockefeller's General Education Board, established in 1902, was a significant funder of medical education reform efforts concurrent with and following the Flexner Report.
 
 The model of medicine the Flexner Report recommended — and that the closures enforced — was the biomedical model: pharmaceutical intervention, surgical procedure, laboratory diagnostics. Each pillar of this model maps directly to an existing Carnegie or Rockefeller supply chain:
 
-- **Surgical intervention** requires steel instruments, steel hospital infrastructure, and the industrial manufacturing base Carnegie controlled.
+- **Surgical intervention** requires steel instruments and steel hospital infrastructure — supply chains that Carnegie's former industry supplied, though Carnegie himself had exited those operations by 1910.
 - **Pharmaceutical intervention** requires synthetic petrochemical compounds from the refining byproduct chains Rockefeller controlled.
 - **Laboratory diagnostics** requires industrial equipment, chemical reagents, and the kind of capital-intensive institutional infrastructure that consolidates around industrial supply networks.
 
-The competing models that the Flexner Report delegitimized — homeopathy, naturopathy, eclectic medicine, traditional botanical practice, midwifery — were not dependent on steel, petrochemicals, or heavy industrial equipment. They were practiced with materials sourced independently of industrial supply chains. They generated no recurring revenue for Carnegie or Rockefeller.
+The competing models that the Flexner Report delegitimized — homeopathy, naturopathy, eclectic medicine, traditional botanical practice, midwifery — were not dependent on steel, petrochemicals, or heavy industrial equipment. They were practiced with materials sourced independently of industrial supply chains. They generated no recurring revenue for Rockefeller's supply chain, and no institutional validation for the model Carnegie's Foundation had enshrined.
 
-**The definition of a cartel:** an organization of producers who agree to coordinate supply, pricing, or production to control a market, often disguised as a standards body or regulatory authority.
+**On the "cartel" framing:** A technical cartel requires active coordination between competing market participants. With Carnegie out of the steel market by 1910, the more precise characterization is *industrial capture* — a system shaped by industrial-era philanthropy (Carnegie Foundation) and an ongoing, direct supply-chain conflict of interest (Rockefeller General Education Board → pharmaceutical medicine). The Rockefeller conflict is documented and clean: Standard Oil petrochemical derivatives became synthetic pharmaceuticals, and the General Education Board directly funded the medical schools teaching the pharmaceutical model. Carnegie's role is real, and the institutional architecture his Foundation commissioned served industrial medicine — but as philanthropic worldview rather than active market coordination.
 
-The Flexner Report is the founding document of the medical cartel. It established what counts as valid medicine, closed the schools teaching alternatives, and did so in a manner that aligned the resulting medical system with existing industrial supply chains — chains controlled by the people who funded the report's institutional home. The Carnegie Foundation commissioned the report. Carnegie Steel supplied the instruments. Standard Oil supplied the drugs. The report called it quality standards.
+The founding document of this capture architecture is the Flexner Report. It established what counts as valid medicine, closed the schools teaching alternatives, and produced a medical system aligned with industrial supply chains. The Carnegie Foundation commissioned it. Standard Oil supplied the drugs. The report called it quality standards.
 
 ---
 
@@ -87,7 +89,7 @@ This is not a subtle error. The mechanism is taught in second-year physiology. H
 
 Managed chronic patients are the revenue model the Flexner apparatus built. Pharmaceutical intervention for symptom management produces recurring prescriptions. Root cause resolution produces former patients.
 
-The cartel, once established, does not need to actively suppress alternative approaches. The incentive structure does it.
+The capture apparatus, once established, does not need to actively suppress alternative approaches. The incentive structure does it.
 
 ---
 
@@ -135,3 +137,7 @@ Whatever happened to the Hippocratic Oath, indeed.
 ---
 
 CC-0 — No rights reserved. This work is dedicated to the public domain.
+
+---
+
+*Updated 2026-12-23: Revised "The Conflict of Interest" section to accurately reflect that Carnegie had divested from Carnegie Steel in 1901, nine years before the Flexner Report. By 1910 he was operating purely as a philanthropist through the Carnegie Foundation, not as an active participant in the steel market. The direct, ongoing supply-chain conflict of interest belongs primarily to Rockefeller (Standard Oil → General Education Board → pharmaceutical medicine). Carnegie's role is better characterized as philanthropic capture — industrial-era worldview encoded into educational standards — rather than active cartel coordination. The subtitle and framing have been updated from "cartel" to "industrial capture" to reflect this distinction. The core argument regarding how industrial interests shaped American medicine remains intact.*

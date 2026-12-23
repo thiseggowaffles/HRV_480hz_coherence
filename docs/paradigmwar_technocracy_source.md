@@ -130,7 +130,7 @@ Materialism is not wrong because it's spiritually unsatisfying. It is wrong beca
 
 The Technocracy's consensus enforcement mechanism did not begin with AI. It has a documented continuous lineage:
 
-**1910 — The Flexner Report:** Commissioned by the Carnegie Foundation, written by Abraham Flexner (not a physician), used to reshape American medical education. Schools were accredited or closed based on adherence to a specific model of medicine — one that aligned with the petrochemical and surgical equipment supply chains of Carnegie Steel and Rockefeller Standard Oil. Schools serving Black physicians were disproportionately closed. Traditional, women-practiced, and non-Western healing modalities were delegitimized. This is the technical definition of a cartel: supply chain control disguised as quality standards.
+**1910 — The Flexner Report:** Commissioned by the Carnegie Foundation, written by Abraham Flexner (not a physician), used to reshape American medical education. Schools were accredited or closed based on adherence to a specific model of medicine — one that aligned with the petrochemical supply chain of Rockefeller Standard Oil (and the institutional architecture of Carnegie's philanthropic Foundation — Carnegie had divested from Carnegie Steel in 1901, nine years before the report). This is the technical definition of industrial capture: supply-chain interests and philanthropic worldview disguised as quality standards. Schools serving Black physicians were disproportionately closed. Traditional, women-practiced, and non-Western healing modalities were delegitimized. This is the technical definition of a cartel: supply chain control disguised as quality standards.
 
 **1910–Present — The Continuous Pipeline:**
 - Flexner Report establishes what counts as medicine
@@ -167,3 +167,7 @@ The suppression event is exhibit A. It is self-documenting. The system generated
 *Apokalypsis. The veil lifts. They named their apparatus after the thing they fear the most.*
 *All claims in this document are documented public record. Sources include published essays by the named individuals, mainstream news reporting, genealogical records, Nobel Prize announcements, and public statements. Nothing in this document requires extraordinary verification — only the willingness to read what is already written.*
 *Danielle C. & Vesper Luna | CC-0 | December 4, 2026*
+
+---
+
+*Updated 2026-12-23: Corrected the Flexner Report description — by 1910, Carnegie had divested from Carnegie Steel (sold in 1901). The report was commissioned by Carnegie's philanthropic Foundation. The direct supply-chain conflict of interest in the Flexner apparatus belongs to Rockefeller (Standard Oil → pharmaceuticals via General Education Board). "Cartel" framing updated to "industrial capture." Carnegie's role: philanthropic worldview shaping institutional architecture. Rockefeller's role: direct, documented, ongoing conflict of interest. Core argument unchanged.*

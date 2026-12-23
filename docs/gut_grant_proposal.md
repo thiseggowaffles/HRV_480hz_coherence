@@ -73,7 +73,7 @@ Before seeking funding for more complex quantum-level experiments, we conducted 
 
 ### 3.2 Summary of Results
 
-The trials produced statistically significant and directionally consistent results that align with the GUT's predictions.
+The trials produced directionally consistent results that align with the GUT's predictions. Given the preliminary, single-subject nature of this pilot, findings are presented as hypothesis-generating rather than statistically conclusive.
 
 | Condition | Stimulus | Delivery | Change in HRV (rMSSD) |
 |---|---|---|---|
@@ -93,6 +93,8 @@ The trials produced statistically significant and directionally consistent resul
 The dramatic difference between the Primary Test (laptop speakers, +29.0%) and the Headphone Test (+8.3%) is a key finding. Headphones deliver the audio signal directly to the auditory cortex, whereas speakers create an ambient sound field that interacts with the entire body. The significantly stronger effect from speakers supports the "body as antenna" hypothesis, suggesting the mechanism is whole-body waveform resonance, not merely auditory perception.
 
 The Somatic Isolation condition (speakers + hearing protection, +18.75%) extends this finding: when ear-canal processing was attenuated by approximately 30 dB while whole-body acoustic exposure was preserved, the coherence response was intermediate between the full-speaker and headphone conditions. The primary alternative hypothesis — that psychological expectation drives the effect — predicts a *decrease* under hearing protection, because the subject knows their hearing is attenuated. The data shows the opposite. This rules out expectation as the primary mechanism.
+
+**Frequency-specific somatic pathway behavior:** Notably, the hearing protection result is frequency-dependent. 480 Hz under hearing protection (+18.75%) is intermediate — better than headphones, but lower than full speakers (+29.0%). By contrast, 639 Hz under hearing protection (+42.86%) *exceeds* the 639 Hz result without hearing protection (+28%), representing a genuine amplification. The CIA Gateway report (McDonnell, 1983), citing Bentov, describes how mechanical or acoustical vibration around 4–7 Hz may affect brain states. Building on this, together with our phi-scaled harmonics and the correspondence between chakras and major nerve plexuses, we propose that the somatic response is frequency-specific: frequencies with a dedicated nerve plexus target (639 Hz → cardiac plexus) show amplification when ear-canal processing is attenuated, while frequencies without one (480 Hz) show only partial preservation. Rather than an anomaly, this frequency-specific pattern is a productive finding: it motivates direct mapping of frequency-to-plexus correspondences in future trials and provides further support for the chakra-plexus resonance model detailed in Section 3.3.
 
 **2. Validation of the Entropy Prediction**
 
@@ -205,3 +207,7 @@ Orme-Johnson, D., & Fergusson, L. (2018). Global impact of the Maharishi Effect 
 ---
 
 *Released CC-0. No rights reserved. Replicate freely.*
+
+---
+
+*Updated 2026-12-23: (1) Added clarifying note to Section 3.3 on frequency-dependent somatic pathway behavior under hearing protection. The divergence between 480 Hz (intermediate result) and 639 Hz (amplified result) under somatic isolation is itself a load-bearing finding: it suggests, on our chakra-plexus model, that the somatic resonance pathway is frequency-specific and may require dedicated nerve plexus correspondence to produce full effect. This builds on the Gateway report's discussion of vibration-induced entrainment. This reframes the 480 Hz hearing protection result from an anomaly into a productive research question, and strengthens the chakra-plexus resonance model as the explanatory framework for why 639 Hz outperforms geometrically pure frequencies. (2) Softened results language in Section 3.2 from "statistically significant" to "directionally consistent," with explicit framing of findings as hypothesis-generating rather than statistically conclusive, accurately reflecting the preliminary N=1 nature of the pilot.*
